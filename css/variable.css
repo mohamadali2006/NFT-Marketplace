@@ -1,0 +1,18 @@
+:root {
+  --btn-bg: #a855f7;
+  --btn-bg-hover: #9333ea;
+  --btn-outline-color: #a855f7;
+  --btn-text-color: #ffffff;
+
+  --btn-radius: 2.5rem;
+
+  --btn-font: "Work Sans", sans-serif;
+
+  --btn-size-primary: 72px;
+  --btn-size-secondary: 60px;
+  --btn-size-tertiary: 46px;
+
+  --btn-icon-size: 20px;
+
+  --transition: 0.25s ease;
+}

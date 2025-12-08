@@ -1,0 +1,141 @@
+sPACE mONO
+
+.space-mono-regular {
+  font-family: "space mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.space-mono-bold {
+  font-family: "space mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.space-mono-regular-italic {
+  font-family: "space mono", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.space-mono-bold-italic {
+  font-family: "space mono", monospace;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.h1-space-mono{
+    font-family: "space mono", monospace;
+    font-weight: 700;
+    font-size: 6.7rem;
+    line-height: 110.00000000000001%;
+}
+
+.h2-space-mono{
+    font-family: "space mono", monospace;
+    font-weight: 700;
+    font-size: 5.1rem;
+    line-height: 110.00000000000001%;
+}
+.h3-space-mono{
+    font-family: "space mono", monospace;
+    font-weight: 700;
+    font-size: 3.8rem;
+    line-height: 120%;
+}
+.h4-space-mono{
+    font-family: "space mono", monospace;
+    font-weight: 700;
+    font-size: 2.8rem;
+    line-height: 140%;
+}
+.h5-space-mono{
+    font-family: "space mono", monospace;
+    font-weight: 700;
+    font-size: 2.2rem;
+    line-height: 160%;
+}
+
+.base-Body{
+    font-family: "space mono", monospace;
+    font-weight: 400;
+    font-size: 1.6rem;
+    line-height: 140%;
+}
+.caption{
+    font-family: "space mono", monospace;
+    font-weight: 400;
+    font-size: 1.2rem;
+    line-height: 110.00000000000001%;
+}
+
+/* work-sans */
+.space-mono-regular {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.space-mono-bold {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.space-mono-regular-italic {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.space-mono-bold-italic {
+  font-family: "Space Mono", monospace;
+  font-weight: 700;
+  font-style: italic;
+}
+
+
+.h1-space-mono{
+    font-family: "space mono", monospace;
+    font-weight: 600;
+    font-size: 6.7rem;
+    line-height: 110.00000000000001%;
+}
+
+.h2-space-mono{
+    font-family: "space mono", monospace;
+    font-weight: 600;
+    font-size: 5.1rem;
+    line-height: 110.00000000000001%;
+}
+.h3-space-mono{
+    font-family: "space mono", monospace;
+    font-weight: 600;
+    font-size: 3.8rem;
+    line-height: 120%;
+}
+.h4-space-mono{
+    font-family: "space mono", monospace;
+    font-weight: 600;
+    font-size: 2.8rem;
+    line-height: 140%;
+}
+.h5-space-mono{
+    font-family: "space mono", monospace;
+    font-weight: 600;
+    font-size: 2.2rem;
+    line-height: 140%;
+}
+
+.base-Body{
+    font-family: "space mono", monospace;
+    font-weight: 400;
+    font-size: 1.6rem;
+    line-height: 140%;
+}
+.caption{
+    font-family: "space mono", monospace;
+    font-weight: 400;
+    font-size: 1.2rem;
+    line-height: 110.00000000000001%;
+}

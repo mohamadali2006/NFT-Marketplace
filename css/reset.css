@@ -1,0 +1,24 @@
+body, html{
+    font-size: 62.5%;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --clr-primary: #fcd980;
+  --clr-primary-hover: #f9c85e;
+  --clr-text-dark: #1b1c2b;
+  --clr-white: #ffffff;
+  --clr-border: rgba(255, 255, 255, 0.3);
+
+  --radius-lg: 41px;
+  --radius-pill: 9999px;
+
+  --transition: all 0.3s ease;
+}

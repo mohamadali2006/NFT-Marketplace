@@ -1,0 +1,51 @@
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  font-family: var(--btn-font);
+  font-weight: 600;
+  border-radius: var(--btn-radius);
+  padding: 0 34px;
+
+  cursor: pointer;
+  transition: var(--transition);
+  border: none;
+  text-decoration: none;
+  font-size: 1.6rem;
+}
+
+.btn--filled {
+  background-color: var(--btn-bg);
+  color: var(--btn-text-color);
+}
+.btn--filled:hover {
+  background-color: var(--btn-bg-hover);
+}
+
+.btn--outline {
+  background-color: transparent;
+  border: 2px solid var(--btn-outline-color);
+  color: var(--btn-outline-color);
+}
+.btn--outline:hover {
+  background-color: var(--btn-outline-color);
+  color: #000;
+}
+
+.btn--primary {
+  height: var(--btn-size-primary);
+}
+.btn--secondary {
+  height: var(--btn-size-secondary);
+}
+.btn--tertiary {
+  height: var(--btn-size-tertiary);
+}
+
+.btn svg {
+  width: var(--btn-icon-size);
+  height: var(--btn-icon-size);
+}
