@@ -12,27 +12,33 @@
   font-style: semi-bold;
   border-radius: var(--radius);
 }
-.btn-primary-filled {
+.btn-primary{
   padding: 20.5px 50px;
   font-size: 2.2rem;
 }
 
-.btn-secondary-filled {
+.btn-secondary{
   padding: 19px 50px;
   font-size: 1.6rem;
 }
 
-.btn-tertiary-filled {
+.btn-tertiary{
   padding: 12px 50px;
   font-size: 1.6rem;
+}
+.btn-filled{
+    background-color: var(--btn-bg);
+    color: var(--fg-text);
+    border: none;
 }
 
 .btn-outline {
   background-color: transparent;
-  color: white;
-  border: 2px solid #a259ff;
+  color: var(--fg-text);
+  border: 2px solid var(--btn-bg);
 }
-
+/* ************************************************************** */
+/* 
 .btn--filled {
   background-color: var(--btn-bg);
   color: var(--btn-text-color);
@@ -64,4 +70,4 @@
 .btn svg {
   width: var(--btn-icon-size);
   height: var(--btn-icon-size);
-}
+} */
